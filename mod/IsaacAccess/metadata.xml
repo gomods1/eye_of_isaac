@@ -1,0 +1,7 @@
+<metadata>
+    <name>The Eye of Isaac</name>
+    <directory>IsaacAccess</directory>
+    <description>Screen reader accessibility for The Binding of Isaac: Repentance+. Requires REPENTOGON and the luadebug launch option.</description>
+    <version>0.2.0</version>
+    <visibility>Private</visibility>
+</metadata>

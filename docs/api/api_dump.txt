@@ -1,0 +1,508 @@
+== globals (Lua 5.4, REPENTOGON 1.1.3a)
+enum Achievement
+enum ActionTriggers
+enum ActiveSlot
+enum AddHealthType
+enum AltRockType
+class Ambush (table)
+  Ambush methods: GetCurrentWave, GetMaxBossChallengeWaves, GetMaxBossrushWaves, GetMaxChallengeWaves, GetNextWave, GetNextWaves, SetMaxBossChallengeWaves, SetMaxBossrushWaves, SetMaxChallengeWaves, SpawnBossrushWave, SpawnWave, StartChallenge
+enum AnimRenderFlags
+enum AnnouncerVoiceMode
+enum AutocompleteType
+enum BabySubType
+enum BackdropType
+enum BagOfCraftingPickup
+enum BatterySubType
+fn Beam
+enum BedSubType
+fn Benchmark
+class BestiaryMenu (table)
+  BestiaryMenu methods: GetBestiaryMenuSprite, GetDeathScreenSprite, GetEnemySprite, GetNumBossPages, GetNumMonsterPages, GetNumPages, GetSelectedElement, GetSelectedPage, SetSelectedElement, SetSelectedPage
+class BitSet128 (table)
+  BitSet128 props: 
+  BitSet128.meta props: 
+enum BlendEquation
+enum BlendFactor
+class BlendMode (table)
+  BlendMode methods: New, NewFromType
+enum BlendType
+enum BloodClotSubtype
+enum BombCostumeLayer
+enum BombSubType
+enum BombVariant
+class BossPoolManager (table)
+  BossPoolManager methods: GetLevelBlacklist, GetPool, GetRemovedBosses, GetRemovedSpecialBosses
+enum BossType
+enum ButtonAction
+enum ButtonActionBitwise
+enum CacheFlag
+enum CallbackPriority
+enum CameraStyle
+fn Capsule
+enum Card
+enum Challenge
+class ChallengeMenu (table)
+  ChallengeMenu methods: GetSelectedChallengeID, GetSprite, SetSelectedChallengeID
+enum ChampionColor
+class CharacterMenu (table)
+  CharacterMenu methods: GetActiveStatus, GetBGSprite, GetBigCharPageSprite, GetCharacterMenuIDFromPlayerType, GetCharacterPortraitSprite, GetCharacterWheelDepth, GetCharacterWheelWidth, GetCompletionMarksSprite, GetDifficulty, GetDifficultyOverlaySprite, GetDifficultyPageSprite, GetEasterEggPageSprite, GetEastereggPageSprite, GetGreedDecoSprite, GetIsCharacterUnlocked, GetNumCharacters, GetPageSwapWidgetSprite, GetPlayerTypeFromCharacterMenuID, GetScrollSpeed, GetSeedEntrySprite, GetSeedPageSprite, GetSeedUnlockPageSprite, GetSelectedCharacterID, GetSelectedCharacterMenu, GetSelectedCharacterPlayerType, GetTaintedBGDecoSprite, GetWinStreakPageSprite, SetActiveStatus, SetCharacterWheelDepth, SetCharacterWheelWidth, SetDifficulty, SetIsCharacterUnlocked, SetScrollSpeed, SetSelectedCharacterID, SetSelectedCharacterMenu, SwapCharacterMenu
+enum CharacterMenuStatus
+enum ChargeType
+enum ChestSubType
+enum CoinSubType
+enum CollectibleType
+class CollectionMenu (table)
+  CollectionMenu methods: GetCollectionMenuSprite, GetDeathScreenSprite, GetSelectedElement, GetSelectedPage, SetSelectedElement, SetSelectedPage
+class Color (table)
+  Color methods: Default
+  Color props: 
+  Color.meta methods: EmberFade, LaserAlmond, LaserChocolate, LaserCoal, LaserFireMind, LaserHoming, LaserIpecac, LaserMother, LaserNumberOne, LaserPoison, LaserSoy, Lerp, ProjectileCageBlue, ProjectileCorpseClusterDark, ProjectileCorpseClusterLight, ProjectileCorpseGreen, ProjectileCorpsePink, ProjectileCorpseWhite, ProjectileCorpseYellow, ProjectileFireWave, ProjectileHoming, ProjectileHushBlue, ProjectileHushGreen, ProjectileHushYellow, ProjectileIpecac, ProjectileMegaSatanBlack, ProjectileMegaSatanWhite, ProjectileSoy, ProjectileTar, TearAlmond, TearChocolate, TearCoal, TearCommonCold, TearHoming, TearIpecac, TearNumberOne, TearScorpio, TearSerpentsKiss, TearSoy, TearTar
+  Color.meta props: 
+fn ColorModifier
+fn ColorParams
+enum CompletionStatus
+enum CompletionType
+enum ConceptionFamiliarFlag
+class Console (table)
+  Console methods: GetCommandHistory, GetHistory, PopHistory, PrintError, PrintWarning, RegisterCommand, RegisterMacro
+enum ConsoleFont
+class ControllerSelectMenu (table)
+  ControllerSelectMenu methods: GetSelectedElement, GetSprite, SetSelectedElement
+class CppContainer (table)
+  CppContainer methods: ArrayProxy, EntityList, Vector
+  CppContainer props: 
+class CustomCacheTag (table)
+  CustomCacheTag methods: FAMILIAR_MULTIPLIER, HEALTH_TYPE, MAX_BOMBS, MAX_COINS, MAX_KEYS, STAT_MULTIPLIER, TEARS_CAP
+class CustomChallengeMenu (table)
+  CustomChallengeMenu methods: GetSelectedChallengeID, GetSprite, SetSelectedChallengeID
+class CutscenesMenu (table)
+  CutscenesMenu methods: GetSelectedElement, GetSprite, SetSelectedElement
+class DailyChallenge (table)
+  DailyChallenge methods: GetChallengeParams
+class DailyChallengeMenu (table)
+  DailyChallengeMenu methods: GetLeaderboardScoreMenuSprite, GetLeaderboardSprite, GetSelectedElement, GetSprite, GetState, GetTimeLeftHours, GetTimeLeftMinutes, GetTimeLeftSeconds, IsLeaderboardVisible, SetSelectedElement, SetState
+enum DamageFlag
+class Debug (table)
+  Debug methods: ForceUnload, GetSignature, ListLoadedFiles
+enum DebugFlag
+class DebugRenderer (table)
+  DebugRenderer methods: Get
+class DeliriumCallbacks (table)
+  DeliriumCallbacks methods: POST_TRANSFORMATION, PRE_TRANSFORMATION, TRANSFORMATION
+class DestinationQuad (table)
+  DestinationQuad methods: NewFromBounds, NewFromRectangle
+enum DialogButtons
+enum DialogIcons
+enum DialogReturn
+enum Difficulty
+enum Dimension
+enum DipSubType
+enum Direction
+enum DoorMask
+enum DoorSlot
+enum DoorState
+enum DoorVariant
+enum DrawStringAlignment
+fn DumpRegistry
+enum DwmWindowAttribute
+enum EffectVariant
+enum Ending
+enum EnemyTargetFlags
+class Entity (table)
+  Entity props: 
+  Entity.meta props: 
+class EntityBomb (table)
+  EntityBomb props: 
+  EntityBomb.meta props: 
+enum EntityCollisionClass
+class EntityConfig (table)
+  EntityConfig methods: GetBaby, GetEntity, GetMaxBabyID, GetMaxPlayerType, GetPlayer
+fn EntityDesc
+class EntityEffect (table)
+  EntityEffect methods: CreateLight, CreateLootPreview
+  EntityEffect props: 
+  EntityEffect.meta methods: IsPlayerCreep
+  EntityEffect.meta props: 
+class EntityFamiliar (table)
+  EntityFamiliar methods: GetRandomWisp
+  EntityFamiliar props: 
+  EntityFamiliar.meta methods: GetOrbitDistance
+  EntityFamiliar.meta props: 
+enum EntityFlag
+enum EntityGridCollisionClass
+class EntityKnife (table)
+  EntityKnife props: 
+  EntityKnife.meta props: 
+class EntityLaser (table)
+  EntityLaser props: 
+  EntityLaser.meta methods: CalculateEndPoint, ShootAngle
+  EntityLaser.meta props: 
+class EntityNPC (table)
+  EntityNPC methods: ShootMaggotProjectile, ThrowLeech, ThrowMaggot, ThrowMaggotAtPos, ThrowRockSpider, ThrowStrider
+  EntityNPC props: 
+  EntityNPC.meta methods: ThrowSpider
+  EntityNPC.meta props: 
+enum EntityPartition
+class EntityPickup (table)
+  EntityPickup methods: GetRandomPickupVelocity, SetupCollectibleGraphics
+  EntityPickup props: 
+  EntityPickup.meta props: 
+class EntityPlayer (table)
+  EntityPlayer methods: CalculateBagOfCraftingOutput
+  EntityPlayer props: 
+  EntityPlayer.meta methods: GetMultiShotPositionVelocity
+  EntityPlayer.meta props: 
+enum EntityPoopVariant
+class EntityProjectile (table)
+  EntityProjectile props: 
+  EntityProjectile.meta props: 
+class EntityPtr (table)
+  EntityPtr props: 
+  EntityPtr.meta props: 
+class EntityRef (table)
+  EntityRef props: 
+  EntityRef.meta props: 
+class EntitySaveStateManager (table)
+  EntitySaveStateManager methods: GetEntityData, GetEntitySaveStateData, TryGetEntityData, TryGetEntitySaveStateData
+enum EntityTag
+class EntityTear (table)
+  EntityTear props: 
+  EntityTear.meta props: 
+enum EntityType
+enum EvaluateStatStage
+enum EventCounter
+enum ExtraHudStyle
+fn ExtractFunctions
+enum FadeoutTarget
+enum FamiliarVariant
+enum FollowerPriority
+class Font (table)
+  Font props: 
+  Font.meta props: 
+class FontRenderSettings (table)
+  FontRenderSettings props: 
+  FontRenderSettings.meta props: 
+fn Game
+enum GameStateFlag
+fn GenericPrompt
+enum GetCollectibleFlag
+fn GetPtrHash
+enum Giantbook
+enum GibFlag
+enum GridCollisionClass
+class GridEntity (table)
+  GridEntity props: 
+  GridEntity.meta props: 
+class GridEntityDesc (table)
+  GridEntityDesc props: 
+  GridEntityDesc.meta props: 
+class GridEntityDoor (table)
+  GridEntityDoor props: 
+  GridEntityDoor.meta props: 
+class GridEntityPit (table)
+  GridEntityPit props: 
+  GridEntityPit.meta props: 
+class GridEntityPoop (table)
+  GridEntityPoop props: 
+  GridEntityPoop.meta props: 
+class GridEntityPressurePlate (table)
+  GridEntityPressurePlate props: 
+  GridEntityPressurePlate.meta props: 
+class GridEntityRock (table)
+  GridEntityRock methods: GetAltRockType, SpawnDrops
+  GridEntityRock props: 
+  GridEntityRock.meta props: 
+class GridEntitySpikes (table)
+  GridEntitySpikes props: 
+  GridEntitySpikes.meta props: 
+class GridEntityTNT (table)
+  GridEntityTNT props: 
+  GridEntityTNT.meta props: 
+enum GridEntityType
+enum GridPoopVariant
+enum GridRooms
+class HUD (table)
+  HUD props: 
+  HUD.meta props: 
+enum HealthType
+enum HeartSubType
+class ImGui (table)
+  ImGui methods: AddButton, AddCallback, AddCheckbox, AddCombobox, AddDragFloat, AddDragInteger, AddElement, AddInputColor, AddInputController, AddInputFloat, AddInputInteger, AddInputKeyboard, AddInputText, AddInputTextMultiline, AddPlotHistogram, AddPlotLines, AddProgressBar, AddRadioButtons, AddSliderFloat, AddSliderInteger, AddTab, AddTabBar, AddText, CreateMenu, CreateWindow, ElementExists, GetGameWindowRect, GetMousePosition, GetVisible, GetWindowChildFlags, GetWindowFlags, GetWindowPinned, Hide, ImGuiToWorld, IsVisible, LinkWindowToElement, PushNotification, RemoveCallback, RemoveColor, RemoveElement, RemoveMenu, RemoveWindow, Reset, SetColor, SetHelpmarker, SetSize, SetTextColor, SetTooltip, SetVisible, SetWindowChildFlags, SetWindowFlags, SetWindowPinned, SetWindowPosition, SetWindowSize, Show, UpdateData, UpdateText, WorldToImGui
+enum ImGuiCallback
+enum ImGuiChildFlags
+enum ImGuiColor
+enum ImGuiData
+enum ImGuiElement
+enum ImGuiNotificationType
+enum ImGuiWindowFlags
+class Input (table)
+  Input methods: GetActionValue, GetButtonValue, GetDeviceNameByIdx, GetMousePosition, GetMouseWheel, IsActionPressed, IsActionTriggered, IsButtonPressed, IsButtonTriggered, IsMouseBtnPressed
+  Input props: 
+enum InputHook
+class Isaac (table)
+  Isaac methods: AddCallback, AddPillEffectToPool, AddPriorityCallback, AllMarksFilled, AllTaintedCompletion, CanStartTrueCoop, CenterCursor, ClearBossHazards, ClearChallenge, ClearCompletionMarks, ConsoleOutput, CountBosses, CountEnemies, CountEntities, CreateTimer, CreateWeapon, DebugString, DestroyWeapon, DrawLine, DrawQuad, ExecuteCommand, Explode, FillCompletionMarks, FindByType, FindInCapsule, FindInRadius, FindTargetPit, GetAchievementIdByName, GetAllowedDoorsMaskForRoomShape, GetAxisAlignedUnitVectorFromDir, GetBabyIdByName, GetBackdropIdByName, GetBossColorIdByName, GetBossColorIdxByName, GetBuiltInCallbackState, GetButtonsSprite, GetCallbackIterator, GetCallbacks, GetCardIdByName, GetChallenge, GetChallengeIdByName, GetClipboard, GetCollectibleSpawnPosition, GetCompletionMark, GetCompletionMarkData, GetCompletionMarks, GetCostumeIdByPath, GetCurrentStageConfigId, GetCurseIdByName, GetCursorSprite, GetCutsceneIdByName, GetDwmWindowAttribute, GetEntityConfig, GetEntitySubTypeByName, GetEntityTypeByName, GetEntityVariantByName, GetFrameCount, GetFreeNearPosition, GetGiantBookIdByName, GetItemConfig, GetItemIdByName, GetLoadedModules, GetLocalizedString, GetModChallengeClearCount, GetModChallengeCompletionData, GetMusicIdByName, GetNanoTime, GetNullItemIdByName, GetPersistentGameData, GetPillEffectByName, GetPlayer, GetPlayerTypeByName, GetPoolIdByName, GetRandomPosition, GetRenderPosition, GetRoomEntities, GetScreenHeight, GetScreenPointScale, GetScreenWidth, GetSoundIdByName, GetString, GetTextWidth, GetTime, GetTrinketIdByName, GetWindowTitle, GridSpawn, HasModData, IsChallengeDone, IsInGame, IsShuttingDown, LevelGeneratorEntry, LoadModData, LoadModDataFromFolder, MarkChallengeAsNotDone, OpenConsole, PlayCutscene, RGON_GetChangelog, RegisterMod, RemoveCallback, RemoveModData, RenderCollectionItem, RenderScaledText, RenderText, RenderToWorld, ReworkBirthright, ReworkCollectible, ReworkTrinket, RunAdditiveCallback, RunCallback, RunCallbackOverIterator, RunCallbackWithParam, RunCallbackWithTwoParams, RunEntityTakeDmgCallback, RunPreRenderCallback, RunTriggerPlayerDeathCallback, SaveModData, ScreenToWorld, ScreenToWorldDistance, SetBuiltInCallbackState, SetCallbackTypeCheck, SetChallengeCompletion, SetClipboard, SetCompletionMark, SetCompletionMarks, SetCurrentFloorBackdrop, SetCurrentFloorMusic, SetCurrentFloorName, SetDwmWindowAttribute, SetIcon, SetWindowTitle, ShowErrorDialog, Spawn, SpawnBoss, StartDailyGame, StartNewGame, TriggerWindowResize, UnClearChallenge, WorldToMenuPosition, WorldToRenderPosition, WorldToScreen, WorldToScreenDistance
+  Isaac props: 
+class IsaacAccess (table)
+  IsaacAccess methods: Buffers, Dev, GameStrings, Input, Loc, Log, Menus, Mod, ModDirectory, Probe, Safe, Speech, Text, Version
+enum ItemAnim
+class ItemConfig (table)
+  ItemConfig methods: CARDTYPE_RUNE, CARDTYPE_SPECIAL, CARDTYPE_SPECIAL_OBJECT, CARDTYPE_SUIT, CARDTYPE_TAROT, CARDTYPE_TAROT_REVERSE, CHARGE_NORMAL, CHARGE_SPECIAL, CHARGE_TIMED, Card, Config, Costume, Item, PillEffect, TAG_ANGEL, TAG_BABY, TAG_BATTERY, TAG_BOB, TAG_BOOK, TAG_DEAD, TAG_DEVIL, TAG_FLY, TAG_FOOD, TAG_GUPPY, TAG_LAZ_SHARED, TAG_LAZ_SHARED_GLOBAL, TAG_MOM, TAG_MONSTER_MANUAL, TAG_MUSHROOM, TAG_NO_CANTRIP, TAG_NO_CHALLENGE, TAG_NO_DAILY, TAG_NO_EDEN, TAG_NO_GREED, TAG_NO_KEEPER, TAG_NO_LOST_BR, TAG_OFFENSIVE, TAG_POOP, TAG_QUEST, TAG_SPIDER, TAG_STARS, TAG_SUMMONABLE, TAG_SYRINGE, TAG_TEARS_UP, TAG_TECH, TAG_UNIQUE_FAMILIAR, TAG_WISP
+  ItemConfig props: 
+class ItemOverlay (table)
+  ItemOverlay methods: GetDelay, GetMegaMushPlayerSprite, GetOverlayID, GetPlayer, GetSprite, Show
+class ItemPool (table)
+  ItemPool props: 
+  ItemPool.meta props: 
+enum ItemPoolType
+enum ItemType
+class KColor (table)
+  KColor methods: Black, Blue, Cyan, Green, Magenta, Red, Transparent, White, Yellow
+  KColor props: 
+  KColor.meta props: 
+class KeyConfigMenu (table)
+  KeyConfigMenu methods: GetSelectedColumn, GetSelectedElement, GetSprite, IsEditActive, SetSelectedColumn, SetSelectedElement
+enum KeySubType
+enum Keyboard
+enum KnifeSubType
+enum KnifeVariant
+enum Language
+enum LaserOffset
+enum LaserSubType
+enum LaserVariant
+class Level (table)
+  Level props: 
+  Level.meta props: 
+enum LevelCurse
+enum LevelStage
+enum LevelStateFlag
+enum LineCheckMode
+enum LocustSubtypes
+fn LootList
+class MainMenu (table)
+  MainMenu methods: GetContinueWidgetSprite, GetGameMenuSprite, GetSelectedElement, SetSelectedElement
+enum MainMenuType
+class MenuManager (table)
+  MenuManager methods: CharacterMenu, GetActiveMenu, GetColorModifierLerpAmount, GetCurrentColorModifier, GetInputMask, GetSeeds, GetShadowSprite, GetTargetColorModifier, GetViewPosition, IsActive, MainMenu, SetActiveMenu, SetColorModifier, SetInputMask, SetViewPosition, StatsMenu
+class Minimap (table)
+  Minimap methods: GetDisplayedSize, GetHoldTime, GetIconsSprite, GetItemIconsSprite, GetShakeDuration, GetShakeOffset, GetState, Refresh, SetHoldTime, SetShakeDuration, SetShakeOffset, SetState
+enum MinimapState
+enum ModCallbacks
+class ModsMenu (table)
+  ModsMenu methods: GetSelectedElement, GetSprite, SetSelectedElement, WasListEdited
+class Module (table)
+  Module methods: GetModIdByReference, GetModReferenceById, ModsLoaded, detail
+enum Mouse
+enum MouseButton
+enum Music
+fn MusicManager
+class NightmareScene (table)
+  NightmareScene methods: GetBackgroundSprite, GetBubbleSprite, GetPlayerExtraPortraitSprite, GetProgressBarMap, GetProgressBarSprite, IsDogmaNightmare
+enum NpcState
+enum NullItemID
+enum NullPickupSubType
+class Options (table)
+  Options props: AimLockEnabled, AnnouncerVoiceMode, AscentVoiceOver, BetterVoidGeneration, BossHPOnBottom, Brightness, BulletVisibility, CameraStyle, ChargeBars, ConsoleFont, Contrast, DebugConsoleEnabled, DisplayPopups, Exposure, ExtraHUDStyle, FadedConsoleDisplay, Filter, FoundHUD, Fullscreen, Gamma, HUDOffset, HushPanicStateFix, JacobEsauControls, Language, MapOpacity, MaxRenderScale, MaxScale, MouseControl, MusicVolume, OnlineChatEnabled, OnlineChatFilterEnabled, OnlineColorSet, OnlineHUD, OnlineInputDelay, OnlinePlayerOpacity, OnlinePlayerVolume, PauseOnFocusLost, PreventModUpdates, QuickRoomClear, RumbleEnabled, SFXVolume, SaveCommandHistory, StatHUDPlanetarium, StreamerMode, TouchMode, UseBorderlessFullscreen, VSync, WindowHeight, WindowPosX, WindowPosY, WindowWidth
+class OptionsMenu (table)
+  OptionsMenu methods: GetGammaWidgetSprite, GetOptionsMenuSprite, GetSelectedElement, SetSelectedElement
+class PathFinder (table)
+  PathFinder props: 
+  PathFinder.meta props: 
+class PauseMenu (table)
+  PauseMenu methods: GetCompletionMarksSprite, GetMyStuffSprite, GetSelectedElement, GetSprite, GetState, GetStatsSprite, SetSelectedElement, SetState
+enum PauseMenuStates
+enum PedestalType
+enum PickupPrice
+enum PickupVariant
+enum PillCardSlot
+enum PillColor
+enum PillEffect
+enum PillEffectSubClass
+enum PlayerForm
+enum PlayerHUDLayout
+class PlayerManager (table)
+  PlayerManager methods: AnyPlayerTypeHasBirthright, AnyPlayerTypeHasCollectible, AnyPlayerTypeHasTrinket, AnyoneHasCollectible, AnyoneHasTrinket, AnyoneIsPlayerType, FirstBirthrightOwner, FirstCollectibleOwner, FirstPlayerByType, FirstTrinketOwner, GetEsauJrState, GetNumCollectibles, GetPlayers, GetRandomCollectibleOwner, GetRandomTrinketOwner, GetTotalTrinketMultiplier, IsCoopPlay, RemoveCoPlayer, SpawnCoPlayer2, SpawnSelectedBaby, TriggerRoomClear
+enum PlayerSpriteLayer
+enum PlayerType
+class PlayerTypes (table)
+  PlayerTypes methods: ActiveItemDesc, PosVel
+  PlayerTypes props: 
+enum PlayerVariant
+enum PocketItemType
+fn Point
+enum PoopPickupSubType
+enum PoopSpellType
+enum PressurePlateVariant
+enum ProceduralEffectActionType
+enum ProceduralEffectConditionType
+class ProceduralItemManager (table)
+  ProceduralItemManager methods: CreateProceduralItem, GetProceduralItem, GetProceduralItemCount
+enum ProjectileFlags
+enum ProjectileMode
+class ProjectileParams (table)
+  ProjectileParams props: 
+  ProjectileParams.meta props: 
+enum ProjectileVariant
+enum PurityState
+class QueueItemData (table)
+  QueueItemData props: 
+  QueueItemData.meta props: 
+class REPENTOGON (table)
+  REPENTOGON methods: Extras, MeetsVersion, Name, Real, Version
+class RNG (table)
+  RNG props: 
+  RNG.meta props: 
+fn Random
+fn RandomFloat
+fn RandomVector
+fn RegisterMod
+enum RenderMode
+class Renderer (table)
+  Renderer methods: CreateImage, GLSLType, GetClipPaneNormal, GetClipPaneThreshold, GetPixelationAmount, GetShaderByType, LoadImage, LoadShader, RenderToImage, ShaderType, StartTransformation, VertexAttributeFormat
+enum RetractingSpikesVariant
+class Room (table)
+  Room props: 
+  Room.meta props: 
+class RoomConfig (table)
+  RoomConfig methods: AddRooms, GetRandomRoom, GetRoomByStageTypeAndVariant, GetStage, LoadStb
+class RoomConfigHolder (table)
+class RoomDescriptor (table)
+  RoomDescriptor methods: CreateGroup, DISPLAY_ALL, DISPLAY_BOX, DISPLAY_ICON, DISPLAY_LOCK, DISPLAY_NONE, FLAG_ALT_BOSS_MUSIC, FLAG_BLUE_REDIRECT, FLAG_CHALLENGE_DONE, FLAG_CLEAR, FLAG_CURSED_MIST, FLAG_DEVIL_TREASURE, FLAG_FLOODED, FLAG_HAS_WATER, FLAG_MAMA_MEGA, FLAG_NO_REWARD, FLAG_NO_WALLS, FLAG_PITCH_BLACK, FLAG_PORTAL_LINKED, FLAG_PRESSURE_PLATES_TRIGGERED, FLAG_RED_ROOM, FLAG_ROTGUT_CLEARED, FLAG_SACRIFICE_DONE, FLAG_SURPRISE_MINIBOSS, FLAG_USE_ALTERNATE_BACKDROP, GetGroupByName
+  RoomDescriptor props: 
+  RoomDescriptor.meta props: 
+enum RoomDisplayFlags
+enum RoomEventOutput
+enum RoomGroup
+enum RoomShape
+enum RoomSubType
+class RoomTransition (table)
+  RoomTransition methods: GetPlayerExtraPortraitSprite, GetTransitionMode, GetVersusScreenSprite, IsRenderingBossIntro, StartBossIntro
+enum RoomTransitionAnim
+enum RoomType
+fn SFXManager
+enum SackSubType
+class SaveMenu (table)
+  SaveMenu methods: GetDeleteButtonSprite, GetDeletePopupSprite, GetSave1DrawingSprite, GetSave2DrawingSprite, GetSave3DrawingSprite, GetSaveSelectMenuSprite, GetSelectedElement, IsDeleteActive, SetSelectedElement, SetSlotSpritesheet
+class ScoreSheet (table)
+  ScoreSheet methods: AddFinishedStage, Calculate, GetBeastBonus, GetBlueBabyBonus, GetDamagePenalty, GetDeliriumBonus, GetExplorationBonus, GetItemPenalty, GetLambBonus, GetMegaSatanBonus, GetMotherBonus, GetRunEnding, GetRunTime, GetRunTimeLevel, GetRunTimeLevelType, GetRushBonus, GetSchwagBonus, GetStageBonus, GetTimePenalty, GetTotalScore, SetRunEnding
+enum SeedEffect
+class Seeds (table)
+  Seeds props: 
+  Seeds.meta methods: CountUnlockedSeedEffects, GetSeedEffect, InitSeedInfo, IsSpecialSeed, IsStringValidSeed, Seed2String, String2Seed
+  Seeds.meta props: 
+enum SkinColor
+enum SlotState
+enum SlotVariant
+enum SortingLayer
+enum SoundEffect
+class SourceQuad (table)
+  SourceQuad methods: NewFromBounds, NewFromRectangle
+enum SpecialQuest
+class SpecialSeedsMenu (table)
+  SpecialSeedsMenu methods: GetSelectedElement, GetSprite, SetSelectedElement
+fn SplitStringByLength
+enum SplitTearType
+class Sprite (table)
+  Sprite props: 
+  Sprite.meta props: 
+class StageTransition (table)
+  StageTransition methods: GetSameStage, SetSameStage
+enum StageType
+fn StartDebug
+class StatsMenu (table)
+  StatsMenu methods: GetSecretsMenuCursorLeftSprite, GetSecretsMenuCursorRightSprite, GetSecretsMenuMiniSprite1, GetSecretsMenuMiniSprite2, GetSecretsMenuMiniSprite3, GetSecretsMenuMiniSprite4, GetSecretsMenuMiniSprite5, GetSecretsMenuMiniSprite6, GetSecretsMenuMiniSprite7, GetSecretsMenuMiniSprite8, GetSecretsMenuMiniSprite9, GetSecretsMenuSprite, GetSelectedElement, GetStatsMenuSprite, IsSecretsMenuVisible, SetSelectedElement
+enum StatusEffect
+enum StbGridType
+enum StbPoopSubType
+enum StbRailVariant
+enum StbRockSubType
+enum StbTeleporterSubType
+enum StbType
+class StringTableCategory (table)
+  StringTableCategory methods: CURSES, DEFAULT, ENTITIES, FORTUNE_GENERAL, FORTUNE_RULES, FORTUNE_SEEDS, ITEMS, MINIBOSSES, ONLINE, PLAYERS, POCKET_ITEMS, RUN_STATUS, STAGES
+enum SuplexState
+enum TaintedMarksGroup
+class TearFlags (table)
+  TearFlags methods: TEAR_ABSORB, TEAR_ACCELERATE, TEAR_ACID, TEAR_ATTRACTOR, TEAR_BACKSTAB, TEAR_BAIT, TEAR_BELIAL, TEAR_BIG_SPIRAL, TEAR_BLACK_HP_DROP, TEAR_BLOOD_BOMB, TEAR_BOMBERANG, TEAR_BONE, TEAR_BOOGER, TEAR_BOOMERANG, TEAR_BOUNCE, TEAR_BOUNCE_WALLSONLY, TEAR_BRIMSTONE_BOMB, TEAR_BURN, TEAR_BURSTSPLIT, TEAR_BUTT_BOMB, TEAR_CARD_DROP_DEATH, TEAR_CHAIN, TEAR_CHARM, TEAR_COIN_DROP, TEAR_COIN_DROP_DEATH, TEAR_CONFUSION, TEAR_CONTINUUM, TEAR_CREEP_TRAIL, TEAR_CROSS_BOMB, TEAR_DARK_MATTER, TEAR_DECELERATE, TEAR_DETONATE, TEAR_ECOLI, TEAR_EFFECT_COUNT, TEAR_EGG, TEAR_ENEMY_TO_WISP, TEAR_EXPLOSIVE, TEAR_EXTRA_GORE, TEAR_FAST_BOMB, TEAR_FEAR, TEAR_FETUS, TEAR_FETUS_BOMBER, TEAR_FETUS_BONE, TEAR_FETUS_BRIMSTONE, TEAR_FETUS_KNIFE, TEAR_FETUS_SWORD, TEAR_FETUS_TECH, TEAR_FETUS_TECHX, TEAR_FLAT, TEAR_FREEZE, TEAR_GHOST_BOMB, TEAR_GIGA_BOMB, TEAR_GISH, TEAR_GLITTER_BOMB, TEAR_GLOW, TEAR_GODS_FLESH, TEAR_GOLDEN_BOMB, TEAR_GREED_COIN, TEAR_GROW, TEAR_HOMING, TEAR_HORN, TEAR_HP_DROP, TEAR_HYDROBOUNCE, TEAR_ICE, TEAR_JACOBS, TEAR_KNOCKBACK, TEAR_LASER, TEAR_LASERSHOT, TEAR_LIGHT_FROM_HEAVEN, TEAR_LUDOVICO, TEAR_MAGNETIZE, TEAR_MIDAS, TEAR_MIGAN, TEAR_MOM_STOMP_WISP, TEAR_MULLIGAN, TEAR_MYSTERIOUS_LIQUID_CREEP, TEAR_NEEDLE, TEAR_NORMAL, TEAR_NO_GRID_DAMAGE, TEAR_OCCULT, TEAR_ORBIT, TEAR_ORBIT_ADVANCED, TEAR_PERMANENT_CONFUSION, TEAR_PERSISTENT, TEAR_PIERCING, TEAR_POISON, TEAR_POP, TEAR_PULSE, TEAR_PUNCH, TEAR_QUADSPLIT, TEAR_RAINBOW, TEAR_REROLL_ENEMY, TEAR_REROLL_ROCK_WISP, TEAR_RIFT, TEAR_ROCK, TEAR_RUNE_DROP_DEATH, TEAR_SAD_BOMB, TEAR_SCATTER_BOMB, TEAR_SHIELDED, TEAR_SHRINK, TEAR_SLOW, TEAR_SPECTRAL, TEAR_SPIRAL, TEAR_SPLIT, TEAR_SPORE, TEAR_SQUARE, TEAR_STICKY, TEAR_TELEPORT, TEAR_TRACTOR_BEAM, TEAR_TURN_HORIZONTAL, TEAR_WAIT, TEAR_WIGGLE
+class TearParams (table)
+  TearParams props: 
+  TearParams.meta props: 
+enum TearVariant
+enum TeleporterVariant
+class TemporaryEffect (table)
+  TemporaryEffect props: 
+  TemporaryEffect.meta props: 
+class TemporaryEffects (table)
+  TemporaryEffects props: 
+  TemporaryEffects.meta props: 
+class TitleMenu (table)
+  TitleMenu methods: GetSprite
+fn ToDegrees
+fn ToRadians
+enum TrinketSlot
+enum TrinketType
+enum UseActiveItemResultFlag
+enum UseFlag
+class Vector (table)
+  Vector methods: FromAngle
+enum WaterClipFlag
+enum WeaponModifier
+enum WeaponType
+fn WeightedOutcomePicker
+enum WispSubType
+class XMLData (table)
+  XMLData methods: GetBossColorByTypeVarSub, GetCurrentMod, GetEntityByTypeVarSub, GetEntryById, GetEntryByName, GetEntryByOrder, GetEntryFromEntity, GetModById, GetNumEntries
+enum XMLNode
+class _G (table)
+  _G methods: Achievement, ActionTriggers, ActiveSlot, AddHealthType, AltRockType, Ambush, AnimRenderFlags, AnnouncerVoiceMode, AutocompleteType, BabySubType, BackdropType, BagOfCraftingPickup, BatterySubType, Beam, BedSubType, Benchmark, BestiaryMenu, BitSet128, BlendEquation, BlendFactor, BlendMode, BlendType, BloodClotSubtype, BombCostumeLayer, BombSubType, BombVariant, BossPoolManager, BossType, ButtonAction, ButtonActionBitwise, CacheFlag, CallbackPriority, CameraStyle, Capsule, Card, Challenge, ChallengeMenu, ChampionColor, CharacterMenu, CharacterMenuStatus, ChargeType, ChestSubType, CoinSubType, CollectibleType, CollectionMenu, Color, ColorModifier, ColorParams, CompletionStatus, CompletionType, ConceptionFamiliarFlag, Console, ConsoleFont, ControllerSelectMenu, CppContainer, CustomCacheTag, CustomChallengeMenu, CutscenesMenu, DailyChallenge, DailyChallengeMenu, DamageFlag, Debug, DebugFlag, DebugRenderer, DeliriumCallbacks, DestinationQuad, DialogButtons, DialogIcons, DialogReturn, Difficulty, Dimension, DipSubType, Direction, DoorMask, DoorSlot, DoorState, DoorVariant, DrawStringAlignment, DumpRegistry, DwmWindowAttribute, EffectVariant, Ending, EnemyTargetFlags, Entity, EntityBomb, EntityCollisionClass, EntityConfig, EntityDesc, EntityEffect, EntityFamiliar, EntityFlag, EntityGridCollisionClass, EntityKnife, EntityLaser, EntityNPC, EntityPartition, EntityPickup, EntityPlayer, EntityPoopVariant, EntityProjectile, EntityPtr, EntityRef, EntitySaveStateManager, EntityTag, EntityTear, EntityType, EvaluateStatStage, EventCounter, ExtraHudStyle, ExtractFunctions, FadeoutTarget, FamiliarVariant, FollowerPriority, Font, FontRenderSettings, Game, GameStateFlag, GenericPrompt, GetCollectibleFlag, GetPtrHash, Giantbook, GibFlag, GridCollisionClass, GridEntity, GridEntityDesc, GridEntityDoor, GridEntityPit, GridEntityPoop, GridEntityPressurePlate, GridEntityRock, GridEntitySpikes, GridEntityTNT, GridEntityType, GridPoopVariant, GridRooms, HUD, HealthType, HeartSubType, ImGui, ImGuiCallback, ImGuiChildFlags, ImGuiColor, ImGuiData, ImGuiElement, ImGuiNotificationType, ImGuiWindowFlags, Input, InputHook, Isaac, IsaacAccess, ItemAnim, ItemConfig, ItemOverlay, ItemPool, ItemPoolType, ItemType, KColor, KeyConfigMenu, KeySubType, Keyboard, KnifeSubType, KnifeVariant, Language, LaserOffset, LaserSubType, LaserVariant, Level, LevelCurse, LevelStage, LevelStateFlag, LineCheckMode, LocustSubtypes, LootList, MainMenu, MainMenuType, MenuManager, Minimap, MinimapState, ModCallbacks, ModsMenu, Module, Mouse, MouseButton, Music, MusicManager, NightmareScene, NpcState, NullItemID, NullPickupSubType, Options, OptionsMenu, PathFinder, PauseMenu, PauseMenuStates, PedestalType, PickupPrice, PickupVariant, PillCardSlot, PillColor, PillEffect, PillEffectSubClass, PlayerForm, PlayerHUDLayout, PlayerManager, PlayerSpriteLayer, PlayerType, PlayerTypes, PlayerVariant, PocketItemType, Point, PoopPickupSubType, PoopSpellType, PressurePlateVariant, ProceduralEffectActionType, ProceduralEffectConditionType, ProceduralItemManager, ProjectileFlags, ProjectileMode, ProjectileParams, ProjectileVariant, PurityState, QueueItemData, REPENTANCE, REPENTANCE_PLUS, REPENTOGON, RNG, Random, RandomFloat, RandomVector, RegisterMod, RenderMode, Renderer, RetractingSpikesVariant, Room, RoomConfig, RoomConfigHolder, RoomDescriptor, RoomDisplayFlags, RoomEventOutput, RoomGroup, RoomShape, RoomSubType, RoomTransition, RoomTransitionAnim, RoomType, SFXManager, SackSubType, SaveMenu, ScoreSheet, SeedEffect, Seeds, SkinColor, SlotState, SlotVariant, SortingLayer, SoundEffect, SourceQuad, SpecialQuest, SpecialSeedsMenu, SplitStringByLength, SplitTearType, Sprite, StageTransition, StageType, StartDebug, StatsMenu, StatusEffect, StbGridType, StbPoopSubType, StbRailVariant, StbRockSubType, StbTeleporterSubType, StbType, StringTableCategory, SuplexState, TaintedMarksGroup, TearFlags, TearParams, TearVariant, TeleporterVariant, TemporaryEffect, TemporaryEffects, TitleMenu, ToDegrees, ToRadians, TrinketSlot, TrinketType, UseActiveItemResultFlag, UseFlag, Vector, WaterClipFlag, WeaponModifier, WeaponType, WeightedOutcomePicker, WispSubType, XMLData, XMLNode, _G, _LUADEBUG, _RunAdditiveCallback, _RunCallback, _RunCallbackWithTwoParams, _RunEntityTakeDmgCallback, _RunGetMultiShotParamsCallbackWithLegacyCompat, _RunPostPickupSelection, _RunPreRenderCallback, _RunTriggerPlayerDeathCallback, _UnloadMod, _VERSION, assert, collectgarbage, coroutine, debug, dofile, error, getmetatable, include, io, ipairs, load, loadfile, math, next, os, package, pairs, pcall, print, rawequal, rawget, rawlen, rawset, require, select, setmetatable, string, table, tonumber, tostring, type, utf8, warn, xpcall
+fn _RunAdditiveCallback
+fn _RunCallback
+fn _RunCallbackWithTwoParams
+fn _RunEntityTakeDmgCallback
+fn _RunGetMultiShotParamsCallbackWithLegacyCompat
+fn _RunPostPickupSelection
+fn _RunPreRenderCallback
+fn _RunTriggerPlayerDeathCallback
+fn _UnloadMod
+fn assert
+fn collectgarbage
+class coroutine (table)
+  coroutine methods: close, create, isyieldable, resume, running, status, wrap, yield
+class debug (table)
+  debug methods: debug, gethook, getinfo, getlocal, getmetatable, getregistry, getupvalue, getuservalue, setcstacklimit, sethook, setlocal, setmetatable, setupvalue, setuservalue, traceback, upvalueid, upvaluejoin
+fn dofile
+fn error
+fn getmetatable
+fn include
+class io (table)
+  io methods: close, flush, input, lines, open, output, popen, read, stderr, stdin, stdout, tmpfile, type, write
+fn ipairs
+fn load
+fn loadfile
+class math (table)
+  math methods: abs, acos, asin, atan, ceil, cos, deg, exp, floor, fmod, huge, log, max, maxinteger, min, mininteger, modf, pi, rad, random, randomseed, sin, sqrt, tan, tointeger, type, ult
+fn next
+class os (table)
+  os methods: clock, date, difftime, execute, exit, getenv, remove, rename, setlocale, time, tmpname
+class package (table)
+  package methods: config, cpath, loaded, loadlib, path, preload, searchers, searchpath
+fn pairs
+fn pcall
+fn print
+fn rawequal
+fn rawget
+fn rawlen
+fn rawset
+fn require
+fn select
+fn setmetatable
+class string (table)
+  string methods: byte, char, dump, find, format, gmatch, gsub, len, lower, match, pack, packsize, rep, reverse, sub, unpack, upper
+class table (table)
+  table methods: concat, insert, move, pack, remove, sort, unpack
+fn tonumber
+fn tostring
+fn type
+class utf8 (table)
+  utf8 methods: char, charpattern, codepoint, codes, len, offset
+fn warn
+fn xpcall

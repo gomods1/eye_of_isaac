@@ -1,0 +1,20 @@
+# Copyrighted game material and third-party source: never commit or ship
+/re/
+
+# Game screenshots, the player's own saves and settings, the old version of the mod
+/shots/
+/saves_backup/
+/legacy/
+
+# The private playbook, shared by all the mods
+/docs/START_HERE.md
+/docs/template_*.md
+
+# Build output (tools/package.py builds the bridge again for a release)
+/out/
+/native/obj/
+/mod/IsaacAccess/bridge/*.dll
+/mod/IsaacAccess/bridge/*.exe
+
+*.log
+__pycache__/

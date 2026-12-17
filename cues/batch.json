@@ -1,0 +1,348 @@
+{
+ "out_dir": "C:/Users/Nitropc/code/mods/isaac/mod/IsaacAccess/bridge/cues",
+ "sounds": [
+  {
+   "out": "enemy.wav",
+   "sr": 48000,
+   "normalize": -8,
+   "layers": [
+    {
+     "type": "synth",
+     "inst": "square",
+     "notes": "E5",
+     "dur": 0.07,
+     "vel": 0.8
+    }
+   ],
+   "fx": [
+    {
+     "type": "distortion",
+     "drive": 2.0,
+     "mix": 0.35,
+     "tone": 3500
+    },
+    {
+     "type": "lowpass",
+     "cutoff": 3500
+    },
+    {
+     "type": "fade",
+     "in": 0.002,
+     "out": 0.03
+    }
+   ]
+  },
+  {
+   "out": "projectile.wav",
+   "sr": 48000,
+   "normalize": -8,
+   "layers": [
+    {
+     "type": "sfx",
+     "kind": "chirp",
+     "params": {
+      "start": 2600,
+      "end": 2000,
+      "dur": 0.045,
+      "wave": "sine"
+     }
+    }
+   ],
+   "fx": [
+    {
+     "type": "fade",
+     "in": 0.002,
+     "out": 0.012
+    }
+   ]
+  },
+  {
+   "out": "door.wav",
+   "sr": 48000,
+   "normalize": -3,
+   "layers": [
+    {
+     "type": "drum",
+     "kind": "woodblock",
+     "params": {
+      "tune": 520
+     }
+    },
+    {
+     "type": "drum",
+     "kind": "woodblock",
+     "at": 0.055,
+     "vel": 0.8,
+     "params": {
+      "tune": 780
+     }
+    }
+   ],
+   "duration": 0.13,
+   "fx": [
+    {
+     "type": "lowpass",
+     "cutoff": 3000
+    },
+    {
+     "type": "fade",
+     "out": 0.03
+    }
+   ]
+  },
+  {
+   "out": "pickup.wav",
+   "sr": 48000,
+   "normalize": -3,
+   "layers": [
+    {
+     "type": "synth",
+     "inst": "bell",
+     "notes": "A6",
+     "dur": 0.16,
+     "vel": 0.6,
+     "params": {
+      "decay": 0.3,
+      "bright": 0.6
+     }
+    }
+   ],
+   "duration": 0.18,
+   "fx": [
+    {
+     "type": "lowpass",
+     "cutoff": 4000
+    },
+    {
+     "type": "fade",
+     "out": 0.04
+    }
+   ]
+  },
+  {
+   "out": "item.wav",
+   "sr": 48000,
+   "normalize": -3,
+   "layers": [
+    {
+     "type": "seq",
+     "inst": "bell",
+     "steps": "D6:0.07 F#6:0.07 A6:0.16",
+     "vel": 0.55,
+     "params": {
+      "decay": 0.4,
+      "bright": 0.5
+     }
+    },
+    {
+     "type": "synth",
+     "inst": "glass",
+     "notes": "D6",
+     "dur": 0.28,
+     "vel": 0.3
+    }
+   ],
+   "duration": 0.3,
+   "fx": [
+    {
+     "type": "lowpass",
+     "cutoff": 4200
+    },
+    {
+     "type": "fade",
+     "out": 0.06
+    }
+   ]
+  },
+  {
+   "out": "ui_tick.wav",
+   "sr": 48000,
+   "normalize": -6,
+   "layers": [
+    {
+     "type": "sfx",
+     "kind": "click",
+     "params": {
+      "tone": 1800
+     }
+    }
+   ],
+   "duration": 0.015,
+   "fx": [
+    {
+     "type": "lowpass",
+     "cutoff": 3500
+    },
+    {
+     "type": "fade",
+     "out": 0.004
+    }
+   ]
+  },
+  {
+   "out": "hazard.wav",
+   "sr": 48000,
+   "normalize": -3,
+   "layers": [
+    {
+     "type": "synth",
+     "inst": "square",
+     "notes": "A5 A#5",
+     "dur": 0.09,
+     "vel": 0.7
+    }
+   ],
+   "fx": [
+    {
+     "type": "ringmod",
+     "mix": 0.3
+    },
+    {
+     "type": "lowpass",
+     "cutoff": 3000
+    },
+    {
+     "type": "fade",
+     "in": 0.002,
+     "out": 0.03
+    }
+   ]
+  },
+  {
+   "out": "obstacle.wav",
+   "sr": 48000,
+   "normalize": -4,
+   "layers": [
+    {
+     "type": "sfx",
+     "kind": "whoosh",
+     "params": {
+      "dur": 0.06,
+      "low": 600,
+      "high": 1200,
+      "direction": "down"
+     }
+    }
+   ],
+   "fx": [
+    {
+     "type": "bandpass",
+     "center": 850,
+     "q": 1.2
+    },
+    {
+     "type": "fade",
+     "in": 0.003,
+     "out": 0.02
+    }
+   ]
+  },
+  {
+   "out": "beacon.wav",
+   "sr": 48000,
+   "normalize": -5,
+   "layers": [
+    {
+     "type": "synth",
+     "inst": "kalimba",
+     "notes": "E6",
+     "dur": 0.16,
+     "vel": 0.7
+    },
+    {
+     "type": "drum",
+     "kind": "rim",
+     "vel": 0.25
+    }
+   ],
+   "duration": 0.22,
+   "fx": [
+    {
+     "type": "mono"
+    },
+    {
+     "type": "lowpass",
+     "cutoff": 5000
+    },
+    {
+     "type": "dragonfly_room",
+     "mix": 0.12,
+     "size": 8,
+     "decay": 0.3
+    },
+    {
+     "type": "mono"
+    },
+    {
+     "type": "fade",
+     "out": 0.05
+    }
+   ]
+  },
+  {
+   "out": "arrive.wav",
+   "sr": 48000,
+   "normalize": -4,
+   "layers": [
+    {
+     "type": "seq",
+     "inst": "kalimba",
+     "steps": "C6:0.07 E6:0.07 G6:0.25",
+     "vel": 0.65
+    }
+   ],
+   "duration": 0.5,
+   "fx": [
+    {
+     "type": "mono"
+    },
+    {
+     "type": "dragonfly_room",
+     "mix": 0.18,
+     "size": 10,
+     "decay": 0.5
+    },
+    {
+     "type": "mono"
+    },
+    {
+     "type": "fade",
+     "out": 0.1
+    }
+   ]
+  },
+  {
+   "out": "aim.wav",
+   "sr": 48000,
+   "normalize": -6,
+   "layers": [
+    {
+     "type": "synth",
+     "inst": "sine",
+     "notes": "F#6",
+     "dur": 0.05,
+     "vel": 0.8
+    },
+    {
+     "type": "synth",
+     "inst": "glass",
+     "notes": "F#6",
+     "dur": 0.06,
+     "vel": 0.4
+    }
+   ],
+   "duration": 0.07,
+   "fx": [
+    {
+     "type": "lowpass",
+     "cutoff": 3800
+    },
+    {
+     "type": "fade",
+     "in": 0.002,
+     "out": 0.025
+    }
+   ]
+  }
+ ]
+}
