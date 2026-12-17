@@ -11,8 +11,10 @@ built on `../installer`.
 - Verified on a separate copy of the game: the launcher's first start (no wizard, REPENTOGON 1.1.3a
   installed, mod speaking, release build, no errors in the log); the installer's window: No changes
   nothing, Install from file, both shortcuts, the last dialog, Uninstall (Lua debug off again).
-- Not verified: the Visual C++ runtime step (this PC has it), the Start the game button, Steam's launch
-  options line.
+- Released: v0.3.0 at gomods1/eye_of_isaac (first public release). The published installer was downloaded and
+  used on a clean game copy: install from GitHub, Start the game (REPENTOGON installed, mod speaking after
+  24 s), uninstall. The files GitHub builds also speak in the real install.
+- Not verified: the Visual C++ runtime step (this PC has it), Steam's launch options line.
 - Renamed for players from Isaac Access to The Eye of Isaac, in all 8 languages, the game's mod list, the
   installer and the shortcuts. `IsaacAccess` stays as the internal name (CLAUDE.md, top).
 

@@ -72,4 +72,4 @@ Each item is ticked only when exercised in the running game.
 - [x] README with the luadebug warning, keys, cue list; release bundle without dev helpers (`tools/package.py`, 2026-12-17)
 - [x] Installer: mod, REPENTOGON launcher, settings, shortcuts, uninstall (2026-12-17; window driven and first start run on a clean game copy)
 - [ ] Installer on a PC without the x86 Visual C++ runtime (the download and the Windows prompt were never exercised)
-- [ ] Publish gomods1/eye_of_isaac and the first release; check Install from GitHub and the release workflow
+- [x] Published gomods1/eye_of_isaac and v0.3.0; Install from GitHub and the release workflow checked (2026-12-17)
